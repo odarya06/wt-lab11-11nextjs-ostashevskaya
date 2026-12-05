@@ -1,0 +1,27 @@
+wt-lab11-11nextjs-ostashevskaya/
+├── app/
+│   ├── about/
+│   │   └── page.tsx          страница /about
+│   ├── api/
+│   │   └── products/
+│   │       └── route.ts      API-маршрут /api/products
+│   ├── components/
+│   │   └── ProductCard.tsx   карточка товара
+│   ├── contacts/
+│   │   └── page.tsx          страница /contacts
+│   ├── products/
+│   │   ├── [id]/
+│   │   │   └── page.tsx      страница товара /products/1
+│   │   └── page.tsx          страница /products
+│   ├── favicon.ico
+│   ├── globals.css
+│   ├── layout.tsx            общий макет и навигация
+│   └── page.tsx              главная страница /
+├── lib/
+│   └── products.ts           данные товаров
+├── public/
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── next.config.ts
+└── tsconfig.json

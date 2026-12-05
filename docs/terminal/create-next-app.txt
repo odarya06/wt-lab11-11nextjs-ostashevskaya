@@ -1,0 +1,56 @@
+Creating a new Next.js app in /tmp/wt-lab11-nextjs-demo.
+
+Using npm.
+
+Initializing project with template: app 
+
+
+Installing dependencies:
+- next
+- react
+- react-dom
+
+Installing devDependencies:
+- @types/node
+- @types/react
+- @types/react-dom
+- eslint
+- eslint-config-next
+- typescript
+
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+npm warn ERESOLVE overriding peer dependency
+
+added 341 packages, and audited 342 packages in 44s
+
+133 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+Generating route types...
+✓ Types generated successfully
+
+Success! Created wt-lab11-nextjs-demo at /tmp/wt-lab11-nextjs-demo
+Inside that directory, you can run several commands:
+
+  npm run dev
+    Starts the development server.
+
+  npm run build
+    Builds the app for production.
+
+  npm start
+    Runs the built app in production mode.
+
+We suggest that you begin by typing:
+
+  cd wt-lab11-nextjs-demo
+  npm run dev
+
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

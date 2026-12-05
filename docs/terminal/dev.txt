@@ -1,0 +1,18 @@
+
+> wt-lab11-11nextjs-ostashevskaya@0.1.0 dev
+> next dev
+
+▲ Next.js 16.5.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.17.0.3:3000
+✓ Ready in 1023ms
+✓ Running next.config.ts took 212ms
+
+ GET / 200 in 536ms (next.js: 278ms, application-code: 258ms)
+ GET /about 200 in 63ms (next.js: 13ms, application-code: 50ms)
+ GET /api/products 200 in 100ms (next.js: 71ms, application-code: 29ms)
+ GET /products 200 in 244ms (next.js: 11ms, application-code: 233ms)
+ GET /api/products 200 in 16ms (next.js: 1.8ms, application-code: 14ms)
+ GET /products/1 200 in 1000ms (next.js: 894ms, application-code: 106ms)
+ GET /contacts 200 in 56ms (next.js: 11ms, application-code: 45ms)
+ GET /api/products 200 in 7ms (next.js: 1.5ms, application-code: 6ms)
