@@ -1,0 +1,3 @@
+origin	https://github.com/odarya06/wt-lab11-11nextjs-ostashevskaya.git (fetch)
+origin	https://github.com/odarya06/wt-lab11-11nextjs-ostashevskaya.git (push)
+c1e81dd Создано приложение Next.js
